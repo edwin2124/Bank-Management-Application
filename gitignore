@@ -1,0 +1,15 @@
+# Compiled binaries
+bank_management
+bank_management.exe
+*.o
+*.out
+*.exe
+
+# Runtime-generated data files
+accounts.dat
+temp.dat
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
